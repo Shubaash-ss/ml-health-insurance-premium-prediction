@@ -4,18 +4,7 @@ A regression-based ML app that predicts an annual health insurance premium from 
 
 **Live demo:** https://ml-health-insurance-premium-prediction-ss.streamlit.app
 
-<!-- TODO: add a screenshot of the app here, e.g. ![App screenshot](assets/app.png) -->
 
-## About and attribution
-
-This project is based on the Codebasics machine learning course project and the instructor's repository [codebasics/ml-project-premium-prediction](https://github.com/codebasics/ml-project-premium-prediction), licensed under Apache 2.0. The model training, the Streamlit app code and the trained artifacts come from the course.
-
-My changes:
-- Relaxed the exact dependency pins in `requirements.txt` (for example pandas and Streamlit were raised) so the app installs on Python 3.12 on Streamlit Community Cloud.
-- Deployed the app on Streamlit Community Cloud.
-- Wrote this documentation.
-
-<!-- TODO: add any further changes you really made (input validation, constants, tests), then keep this list accurate. -->
 
 ## What it does
 
