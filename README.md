@@ -74,6 +74,4 @@ pip install -r requirements.txt
 streamlit run main.py
 ```
 
-## License
 
-Apache License 2.0, as in the source repository. See `LICENSE`. The source files carry the original course attribution comment; modifications are listed above.
